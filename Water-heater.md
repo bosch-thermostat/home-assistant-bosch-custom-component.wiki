@@ -1,0 +1,1 @@
+Water heater is called DHW in Bosch environment.
