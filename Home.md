@@ -15,5 +15,6 @@ Others will have to use connection via Xmpp and bosch server. This is not suppor
 Known working devices:
 * Buderus KM100
 * Buderus KM200
+* Buderus RC35
 
 
