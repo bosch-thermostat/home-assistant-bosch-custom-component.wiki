@@ -8,9 +8,11 @@ Currently this component and upstream lib supports only several models of thermo
 - RC35 **tested**
 - RC20F
 
-If you are willing to test if your thermostat is able to work with this component you can download `default.json` and change it to meet your needs.
+If you are willing to test if your thermostat is able to work with this component you can make several bosch_scans, download `default.json` and change it according to your installation.
 
 https://github.com/moustic999/bosch-thermostat-http-client-python/blob/dev/bosch_thermostat_http/db/default.json
+
+After work save your file to **~/.homeassistant/custom_bosch_db.json**
 
 eg RC300 connected via CAN bus might work like this (water_heater won't work on CAN probably):
 
