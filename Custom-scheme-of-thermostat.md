@@ -16,6 +16,8 @@ After work save your file to **~/.homeassistant/custom_bosch_db.json**
 
 eg RC300 connected via CAN bus might work like this (water_heater won't work on CAN probably):
 
+### Example
+
 ```
 {
     "01.06.02": {
