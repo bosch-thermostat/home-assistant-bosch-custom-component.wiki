@@ -34,7 +34,7 @@ Next we remove the installed `bosch_thermostat_http` and link it to the git repo
 ```bash
 rm -rf venv/lib/python3.8/site-packages/bosch_thermostat_http
 ln -s ~/bosch-thermostat-http-client-python/bosch_thermostat_http venv/lib/python3.8/site-packages/bosch_thermostat_http
-ln -s ~/root/.homeassistant/custom_components/bosch ~/home-assistant-bosch-custom-component/custom_components/bosch/
+ln -s ~/home-assistant-bosch-custom-component/custom_components/bosch  ~/.homeassistant/custom_components/bosch
 ```
 
 Next, we can create a default `configuration.yaml` file enable debug logs for the component. We use [Visual Studio Code](https://code.visualstudio.com/download). This is a great editor and also has a WSL extension you should install. Then you can simply do `code <myfile>` and it will open an editor window where you can nicely edit files from WSL Ubuntu.
