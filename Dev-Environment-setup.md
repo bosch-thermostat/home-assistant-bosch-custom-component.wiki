@@ -67,5 +67,11 @@ homeassistant:
   time_zone: Europe/Luxembourg
 ```
 
+Once this is done, start hass by simply doing 
+
+```
+hass
+```
+
 ## Docker on Windows.
 
