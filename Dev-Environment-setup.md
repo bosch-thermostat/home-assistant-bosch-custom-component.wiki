@@ -74,6 +74,10 @@ cd ~
 hass
 ```
 
+> Be patient. The first time this could take a while. After 1-2 minute, it should be ok.
+
+Now go to `http://127.0.0.1:8123/` and finish the onboarding. Enjoy !
+
 Note: If hass does not start, or you have not enabled your venv (you should see a `(venv) in front of the terminal line` then execute the following command to load the `virtualenv`.
 
 ```bash
