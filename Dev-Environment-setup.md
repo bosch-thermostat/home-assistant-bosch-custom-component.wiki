@@ -81,5 +81,3 @@ cd ~
 source homeassistant/venv/bin/activate
 ```
 
-## Docker on Windows.
-
