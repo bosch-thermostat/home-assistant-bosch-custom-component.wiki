@@ -14,7 +14,11 @@ Then, install `Python 3.8` and `VirtualEnv`.
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt install python3.8 python3.8-venv
+```
 
+Clone and install the different components
+
+```
 cd ~
 git clone https://github.com/pszafer/home-assistant-bosch-custom-component.git
 git clone -b dev https://github.com/moustic999/bosch-thermostat-http-client-python.git
@@ -23,10 +27,44 @@ cd homeassistant
 python3.8 -m venv venv
 source venv/bin/activate
 pip3.8 install homeassistant bosch-thermostat-http-client
+```
+
+Next we remove the install `bosch_thermostat_http` install and link it to the git repository. This way, you can easily test new versions by either checking out specific branches in `~/bosch-thermostat-http-client-python/bosch_thermostat_http` or `~/home-assistant-bosch-custom-component/`
+
+```
 rm -rf venv/lib/python3.8/site-packages/bosch_thermostat_http
 ln -s ~/bosch-thermostat-http-client-python/bosch_thermostat_http venv/lib/python3.8/site-packages/bosch_thermostat_http
 ln -s ~/root/.homeassistant/custom_components/bosch ~/home-assistant-bosch-custom-component/custom_components/bosch/
-hass
+```
+
+Next, we can create a default `configuration.yaml` file enable debug logs for the component.
+
+``` 
+code ~/.homeassistant/configuration.yaml
+```
+
+Put the following content into the file and save it.
+
+> Note: We removed here `default_config` and `discovery` so that we do not accidentally add all devices we don't need.
+
+```yaml
+frontend:
+config:
+api:
+history:
+
+logger:
+  default: warning
+  logs:
+    frontend: debug
+    homeassistant.components.frontend: debug
+    custom_components.bosch: debug
+    bosch_thermostat_http: debug
+
+homeassistant:
+  name: MyTestHA
+  unit_system: metric
+  time_zone: Europe/Luxembourg
 ```
 
 ## Docker on Windows.
