@@ -10,7 +10,7 @@ First, start the Ubuntu termainal by going to Windows key and searching for `Ubu
 
 Then, install `Python 3.8` and `virtualenv`.
 
-```
+```bash
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt install python3.8 python3.8-venv
@@ -18,7 +18,7 @@ sudo apt install python3.8 python3.8-venv
 
 Clone and install the different components
 
-```
+```bash
 cd ~
 git clone https://github.com/pszafer/home-assistant-bosch-custom-component.git
 git clone -b dev https://github.com/moustic999/bosch-thermostat-http-client-python.git
@@ -31,7 +31,7 @@ pip3.8 install homeassistant bosch-thermostat-http-client
 
 Next we remove the installed `bosch_thermostat_http` and link it to the git repository. This way, you can easily test new versions by either checking out specific branches in `~/bosch-thermostat-http-client-python/bosch_thermostat_http` or `~/home-assistant-bosch-custom-component/`
 
-```
+```bash
 rm -rf venv/lib/python3.8/site-packages/bosch_thermostat_http
 ln -s ~/bosch-thermostat-http-client-python/bosch_thermostat_http venv/lib/python3.8/site-packages/bosch_thermostat_http
 ln -s ~/root/.homeassistant/custom_components/bosch ~/home-assistant-bosch-custom-component/custom_components/bosch/
@@ -39,7 +39,7 @@ ln -s ~/root/.homeassistant/custom_components/bosch ~/home-assistant-bosch-custo
 
 Next, we can create a default `configuration.yaml` file enable debug logs for the component.
 
-``` 
+``` bash
 code ~/.homeassistant/configuration.yaml
 ```
 
