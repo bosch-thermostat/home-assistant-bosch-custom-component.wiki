@@ -70,7 +70,15 @@ homeassistant:
 Once this is done, start hass by simply doing 
 
 ```
+cd ~
 hass
+```
+
+If hass does not start, or you have not enabled your venv (you should see a `(venv) in front of the terminal line` then execute the following command to load the `virtualenv`.
+
+```bash
+cd ~
+source homeassistant/venv/bin/activate
 ```
 
 ## Docker on Windows.
