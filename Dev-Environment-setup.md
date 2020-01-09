@@ -8,7 +8,7 @@ Follow the insutrctions here: https://docs.microsoft.com/en-us/windows/wsl/insta
 
 First, start the Ubuntu termainal by going to Windows key and searching for `Ubuntu 18.04 LTS`.
 
-Then, install `Python 3.8` and `VirtualEnv`.
+Then, install `Python 3.8` and `virtualenv`.
 
 ```
 sudo apt install software-properties-common
@@ -29,7 +29,7 @@ source venv/bin/activate
 pip3.8 install homeassistant bosch-thermostat-http-client
 ```
 
-Next we remove the install `bosch_thermostat_http` install and link it to the git repository. This way, you can easily test new versions by either checking out specific branches in `~/bosch-thermostat-http-client-python/bosch_thermostat_http` or `~/home-assistant-bosch-custom-component/`
+Next we remove the installed `bosch_thermostat_http` and link it to the git repository. This way, you can easily test new versions by either checking out specific branches in `~/bosch-thermostat-http-client-python/bosch_thermostat_http` or `~/home-assistant-bosch-custom-component/`
 
 ```
 rm -rf venv/lib/python3.8/site-packages/bosch_thermostat_http
