@@ -74,7 +74,7 @@ cd ~
 hass
 ```
 
-If hass does not start, or you have not enabled your venv (you should see a `(venv) in front of the terminal line` then execute the following command to load the `virtualenv`.
+> If hass does not start, or you have not enabled your venv (you should see a `(venv) in front of the terminal line` then execute the following command to load the `virtualenv`.
 
 ```bash
 cd ~
