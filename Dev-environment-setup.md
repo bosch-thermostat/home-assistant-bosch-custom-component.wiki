@@ -34,7 +34,7 @@ mkdir homeassistant .homeassistant .homeassistant/custom_components
 cd homeassistant
 python3.8 -m venv venv
 source venv/bin/activate
-pip3.8 install homeassistant bosch-thermostat-http-client
+pip3.8 install homeassistant bosch-thermostat-client
 ```
 
 Next we remove the installed `bosch_thermostat_http` and link it to the git repository. This way, you can easily test new versions by either checking out specific branches in `~/bosch-thermostat-http-client-python/bosch_thermostat_http` or `~/home-assistant-bosch-custom-component/`
