@@ -28,8 +28,8 @@ Clone and install the different components
 
 ```bash
 cd ~
-git clone https://github.com/pszafer/home-assistant-bosch-custom-component.git
-git clone -b dev https://github.com/moustic999/bosch-thermostat-http-client-python.git
+git clone https://github.com/bosch-thermostat/home-assistant-bosch-custom-component.git
+git clone -b dev https://github.com/bosch-thermostat/bosch-thermostat-client-python
 mkdir homeassistant .homeassistant .homeassistant/custom_components
 cd homeassistant
 python3.8 -m venv venv
