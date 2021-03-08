@@ -13,8 +13,12 @@ Pratically, if you are using "Buderus MyDevice" app, "Bosch ProControl" this com
 Others will have to use connection via Xmpp and bosch server. This is not supported in this component.  
 
 Known working devices:
-* Buderus KM100
-* Buderus KM200
-* Buderus RC35
+
+| Type | Brand | Model | Country |
+| ---- | ----- | ----- | ---- |
+| IVT  | Buderus | KM100 |
+| IVT  | Buderus | KM200 |
+| IVT | Buderus | RC35 |
+| NEFIT | Junkers | CT100 |
 
 
