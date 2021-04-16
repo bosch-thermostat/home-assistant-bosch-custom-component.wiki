@@ -2,18 +2,30 @@ To setup component go to Integration page in Home Assistant, click + to add inte
 Bosch thermostat.
 [[https://user-images.githubusercontent.com/690510/70213161-00125e80-1739-11ea-8b02-4f411946941d.png|width=300px]]
 
-# First step. Login information
-Then screen will appear:
+# First step. Device type.
+Choose your device type.
+For:
+- CT200 - EasyControl,
+- NEFIT - NEFIT
+- KM200, RC300 etc. - IVT
 
-[[https://user-images.githubusercontent.com/690510/63684315-e76ee000-c7fc-11e9-8562-df24e1dd6fb0.png|width=300px]]
+![image](https://user-images.githubusercontent.com/690510/114990692-10902880-9e99-11eb-91b0-253cc1009817.png)
+
+Choose protocol for IVT - either XMPP or HTTP (HTTP is local).
+For rest of devices it's only possible to use XMPP.
+Then screen will appear with following inputs:
+- SERIAL Number / IP Address
+- Access token
+- Password
 
 Now you have to find sticker on your KM device (sample sticker below) and put info as follows:
 * IP Address -> ip address of your device
 * Access token -> password from sticker without dashes (-)
 
+
 [[https://user-images.githubusercontent.com/690510/63684441-33ba2000-c7fd-11e9-848c-b32c7b505417.png|width=300px]]
 
-* Password -> password you set in application
+* Password -> password you set in application My Mode or similar.
 
 # Second step. Areas.
 
