@@ -37,11 +37,11 @@ source venv/bin/activate
 pip3.8 install homeassistant bosch-thermostat-client
 ```
 
-Next we remove the installed `bosch_thermostat_http` and link it to the git repository. This way, you can easily test new versions by either checking out specific branches in `~/bosch-thermostat-http-client-python/bosch_thermostat_http` or `~/home-assistant-bosch-custom-component/`
+Next we remove the installed `bosch-thermostat-client` and link it to the git repository. This way, you can easily test new versions by either checking out specific branches in `~/bosch-thermostat-client-python/bosch_thermostat_http` or `~/home-assistant-bosch-custom-component/`
 
 ```bash
-rm -rf venv/lib/python3.8/site-packages/bosch_thermostat_http
-ln -s ~/bosch-thermostat-http-client-python/bosch_thermostat_http venv/lib/python3.8/site-packages/bosch_thermostat_http
+rm -rf venv/lib/python3.8/site-packages/bosch-thermostat-client
+ln -s ~/bosch-thermostat-http-client-python/bosch-thermostat-client venv/lib/python3.8/site-packages/bosch-thermostat-client
 ln -s ~/home-assistant-bosch-custom-component/custom_components/bosch  ~/.homeassistant/custom_components/bosch
 ```
 
