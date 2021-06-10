@@ -25,7 +25,7 @@ Now you have to find sticker on your KM device (sample sticker below) and put in
 
 [[https://user-images.githubusercontent.com/690510/63684441-33ba2000-c7fd-11e9-848c-b32c7b505417.png|width=300px]]
 
-* Password -> password you set in application My Mode or similar. For EasyControl look note below. [#password-in-easycontrol-type-app-ct200](/#password-in-easycontrol-type-app-ct200)
+* Password -> password you set in application My Mode or similar. For EasyControl look note below. [#password-in-easycontrol-type-app-ct200](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Integrations-config#password-in-easycontrol-type-app-ct200)
 
 # Second step. Areas.
 
@@ -36,7 +36,11 @@ If you want put devices in areas. Wait for about 5 seconds and choose area for g
 # Configuration done!
 
 Go to sensors section in Wiki to configure sensors.
+
+
+
 ---------
+
 
 ## Password in EasyControl type app (CT200)
 
