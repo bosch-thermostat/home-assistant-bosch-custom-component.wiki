@@ -45,7 +45,7 @@ Go to sensors section in Wiki to configure sensors.
 ## Password in EasyControl type app (CT200)
 
 1. Go to Settings:
-![image](https://user-images.githubusercontent.com/690510/121515873-f03e9f00-c9ed-11eb-9997-4e228b99abf5.png)
+[[https://user-images.githubusercontent.com/690510/121515873-f03e9f00-c9ed-11eb-9997-4e228b99abf5.png|width=300px]]
 2. Go to Personal
-![image](https://user-images.githubusercontent.com/690510/121515935-ffbde800-c9ed-11eb-916f-746e498575db.png)
+[[https://user-images.githubusercontent.com/690510/121515935-ffbde800-c9ed-11eb-916f-746e498575db.png|width=300px]
 3. Next screen has option to Change your thermostat password.
