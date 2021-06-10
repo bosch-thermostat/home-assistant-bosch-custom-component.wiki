@@ -25,7 +25,7 @@ Now you have to find sticker on your KM device (sample sticker below) and put in
 
 [[https://user-images.githubusercontent.com/690510/63684441-33ba2000-c7fd-11e9-848c-b32c7b505417.png|width=300px]]
 
-* Password -> password you set in application My Mode or similar.
+* Password -> password you set in application My Mode or similar. For EasyControl look note below.
 
 # Second step. Areas.
 
@@ -36,3 +36,11 @@ If you want put devices in areas. Wait for about 5 seconds and choose area for g
 # Configuration done!
 
 Go to sensors section in Wiki to configure sensors.
+
+## Password in EasyControl type app (CT200)
+
+1. Go to Settings:
+![image](https://user-images.githubusercontent.com/690510/121515873-f03e9f00-c9ed-11eb-9997-4e228b99abf5.png)
+2. Go to Personal
+![image](https://user-images.githubusercontent.com/690510/121515935-ffbde800-c9ed-11eb-916f-746e498575db.png)
+3. Next screen has option to Change your thermostat password.
