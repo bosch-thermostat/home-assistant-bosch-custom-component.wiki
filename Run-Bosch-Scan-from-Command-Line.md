@@ -1,14 +1,14 @@
-Instructions to setup dev environment
+Instructions to setup an environment to scan your network without Home Assistant. Needed to verify the library and track potential issues.
 
 ## Windows setup using Windows Subsystem Linux 
 
-Follow the insutrctions here: https://docs.microsoft.com/en-us/windows/wsl/install-win10 and setup WSL on your machine. For this documentation, we will use Ubuntu LTS 20.04 as the distribution. 
+Follow the insutrctions here: https://docs.microsoft.com/en-us/windows/wsl/install and setup WSL on your machine. The defalut Linux installation is a Ubuntu 20.04 LTS (as of Nov 5th, 2021). This will be used for this documentation.  
 
-First, start the Ubuntu termainal by going to Windows key and searching for `Ubuntu 20.04 LTS`.
+Start the Ubuntu termainal by going to Windows key and searching for `Ubuntu 20.04 LTS`.
 
-## Ubuntu
+## Install `Python 3.8/3.9` and `virtualenv` on Ubuntu
 
-Then, install `Python 3.8/3.9` and `virtualenv`.
+
 Commands below are for python 3.8. If you have python 3.9 replace python3.8 with python3.9.
 
 ```bash
@@ -16,8 +16,19 @@ sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt install python3.8 python3.8-venv
 ```
+Some Background:
+
+software-properties-common  provides an abstraction of the used apt repositories. It allows you to easily manage your distribution and independent software vendor software sources.
+
+deadsnakes are new and old Python versions for Ubuntu.
+
+python3.8-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
 
 ## Arch
+
+pacman is a utility which manages software packages in Linux. It uses simple compressed files as a package format, and maintains a text-based package database (more of a hierarchy), just in case some hand tweaking is necessary.
+
+sudo apt install pacman
 
 ```bash
 pacman -S python
@@ -36,12 +47,161 @@ source venv/bin/activate
 pip3.8 install bosch-thermostat-client
 ```
 
-Run
+## Scan your Bosch devices 
+
 ```bash
 bosch_cli scan --host=SERIAL --token=XXXX --password=YYYY --protocol=XMPP --device=IVT
 ```
+
+The output of the scan may look like this:  
+```
+(venv) user@Base:~/bosch/venv/share/python-wheels$ bosch_cli scan --host=123456789 --token=mytoken --password=mypassword --protocol=XMPP --device=EASYCONTROL -d  
+2021-11-07 12:45:50 INFO (MainThread) [bosch_thermostat_client.bosch_cli] Debug mode active  
+2021-11-07 12:45:51 INFO (MainThread) [bosch_thermostat_client.bosch_cli] Running scan  
+2021-11-07 12:45:51 INFO (MainThread) [bosch_thermostat_client.bosch_cli] Successfully connected to gateway. Found UUID: 123456789  
+2021-11-07 12:45:51 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] 400 HTTP Error - ['HTTP/1.1 404 Not Found', 'Seq-No: 5', 'Content-Length: 0', 'Content-Type: application/json', 'Connection: close', '', '']  
+2021-11-07 12:45:51 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /systemStates  
+2021-11-07 12:45:55 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] 400 HTTP Error - ['HTTP/1.1 405 Method Not Allowed', 'Seq-No: 52', 'Content-Length: 0', 'Content-Type: application/json', 'Connection: close', '', '']  
+2021-11-07 12:45:55 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /gateway/test/EEPROMvalues
+2021-11-07 12:46:06 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] 400 HTTP Error - ['HTTP/1.1 404 Not Found', 'Seq-No: 182', 'Content-Length: 0', 'Content-Type: application/json', 'Connection: close', '', '']  
+2021-11-07 12:46:06 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /solarCircuits  
+2021-11-07 12:46:06 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] 400 HTTP Error - ['HTTP/1.1 404 Not Found', 'Seq-No: 183', 'Content-Length: 0', 'Content-Type: application/json', 'Connection: close', '', '']  
+2021-11-07 12:46:06 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /recordings
+2021-11-07 12:46:17 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] 400 HTTP Error - ['HTTP/1.1 400 Bad Request', 'Seq-No: 0', 'Content-Length: 0', 'Content-Type: application/json', 'Connection: close', '', '']  
+2021-11-07 12:46:17 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /devices/productLookup  
+2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] 400 HTTP Error - ['HTTP/1.1 404 Not Found', 'Seq-No: 0', 'Content-Length: 0', 'Content-Type: application/json', 'Connection: close', '', '']  
+2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /ecus  
+2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] 400 HTTP Error - ['HTTP/1.1 404 Not Found', 'Seq-No: 0', 'Content-Length: 0', 'Content-Type: application/json', 'Connection: close', '', '']  
+2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /application  
+2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] 400 HTTP Error - ['HTTP/1.1 404 Not Found', 'Seq-No: 0', 'Content-Length: 0', 'Content-Type: application/json', 'Connection: close', '', '']  
+2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /gservice_tariff  
+2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.bosch_cli] Successfully saved result to file: rawscan_101021324.json  
+```
+The HTTP error statments do not indicate a failure of the scan. Some HTTP requests were not answered for this device. The critical line is "Successfully connected to gateway. Found UUID: 123456789". 
+
+## Troubleshooting
+
+Double check the host serial and the token. They are 9 digit numbers and upper/lower characters for a CT200 Easycontrol. No spaces. Please also double check the passwort. For CT200 it is to be set in the EasyControl app within the section "Settings"-"Personal".
+
+## Rawscan sample 
+
+For the scan above the HTTP exceptions show as "not found" in the JSON, whis is in line with expectations.
+
+```
+  {
+     "/systemStates": "not found"
+  },
+```
+
+The scan will show the gateway (e.g. the CT200) and the connected sensors. Details of your home system should be visible in your JSON. E.g. search for "/gateway/versionFirmware" to find the firmware version of you gateway. 
+
+```
+       {
+            "id": "/gateway/versionFirmware",
+            "type": "stringValue",
+            "writeable": 0,
+            "recordable": 0,
+            "value": "03.06.05"
+        }
+```
+
+The different sensors/thermostat are listed in the section " "id": "/devices",". In my case one gateway and 5 valves.
+```
+        {
+            "id": "/devices",
+            "type": "refEnum",
+            "references": [
+                {
+                    "id": "/devices/dev1"
+                },
+                {
+                    "id": "/devices/dev2"
+                },
+                {
+                    "id": "/devices/dev3"
+                },
+                {
+                    "id": "/devices/dev4"
+                },
+                {
+                    "id": "/devices/dev5"
+                },
+                {
+                    "id": "/devices/dev6"
+                },
+                {
+                    "id": "/devices/device1"
+                },
+                {
+                    "id": "/devices/device2"
+                },
+                {
+                    "id": "/devices/device3"
+                },
+                {
+                    "id": "/devices/device4"
+                },
+                {
+                    "id": "/devices/device5"
+                },
+                {
+                    "id": "/devices/device6"
+                },
+                {
+                    "id": "/devices/list"
+                },
+                {
+                    "id": "/devices/productLookup"
+                }
+            ]
+        }
+```
+
+You should find your gateway name in the node "id": "/devices/device1/name".
+```
+        {
+            "id": "/devices/device1/name",
+            "type": "stringValue",
+            "writeable": 1,
+            "recordable": 0,
+            "value": "EasyControl"
+        }
+```
+
+In a working Bosch client connection, you should be able to find many details of your home setup.
+
+## Reference bosch_cli scan usage 
 
 For more info about command creation run:
 ```
 bosch_cli scan --help
 ```
+
+Options as Nov 7th, 2021:
+Usage: bosch_cli scan [OPTIONS]
+
+  Create rawscan of Bosch thermostat.
+
+Options:
+  --host TEXT                     IP address of gateway or SERIAL for XMPP
+                                  [required]
+  --token TEXT                    Token from sticker without dashes.
+                                  [required]
+  --password TEXT                 Password you set in mobile app.
+  --protocol [XMPP|HTTP]          Bosch protocol. Either XMPP or HTTP.
+                                  [required]
+  --device [NEFIT|IVT|EASYCONTROL]
+                                  Bosch device type. NEFIT, IVT or
+                                  EASYCONTROL.  [required]
+  -d, --debug                     Set Debug mode. Single debug is debug of
+                                  this lib. Second d is debug of aioxmpp as
+                                  well.
+  -o, --output TEXT               Path to output file of scan. Default to
+                                  [raw/small]scan_uuid.json
+  --stdout                        Print scan to stdout
+  -d, --debug
+  -i, --ignore-unknown            Ignore unknown device type. Try to scan
+                                  anyway. Useful for discovering new devices.
+  -s, --smallscan [HC|DHW|SENSORS|RECORDINGS]
+                                  Scan only single circuit of thermostat.
+  --help                          Show this message and exit.
