@@ -49,6 +49,8 @@ pip3.8 install bosch-thermostat-client
 
 ## Scan your Bosch devices 
 
+Use the following command to scan your network for the Bosch gateway and gather information about your setup.
+
 ```bash
 bosch_cli scan --host=SERIAL --token=XXXX --password=YYYY --protocol=XMPP --device=IVT
 ```
