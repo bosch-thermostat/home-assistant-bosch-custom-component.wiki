@@ -2,7 +2,7 @@ Instructions to setup an environment to scan your network without Home Assistant
 
 ## Windows setup using Windows Subsystem Linux 
 
-Follow the insutrctions here: https://docs.microsoft.com/en-us/windows/wsl/install and setup WSL on your machine. The defalut Linux installation is a Ubuntu 20.04 LTS (as of Nov 5th, 2021). This will be used for this documentation.  
+Follow the insutrctions here: https://docs.microsoft.com/en-us/windows/wsl/install and setup WSL on your machine. The default Linux installation is a Ubuntu 20.04 LTS (as of Nov 5th, 2021). This will be used for this documentation.  
 
 Start the Ubuntu termainal by going to Windows key and searching for `Ubuntu 20.04 LTS`.
 
@@ -107,7 +107,7 @@ The scan will show the gateway (e.g. the CT200) and the connected sensors. Detai
         }
 ```
 
-The different sensors/thermostat are listed in the section " "id": "/devices",". In my case one gateway and 5 valves.
+The different sensors/thermostat are listed in the section " "id": "/devices",". In this example, we have one gateway and 5 valves.
 ```
         {
             "id": "/devices",
@@ -180,9 +180,9 @@ bosch_cli scan --help
 ```
 
 Options as Nov 7th, 2021:
-Usage: bosch_cli scan [OPTIONS]
 
-  Create rawscan of Bosch thermostat.
+Usage: bosch_cli scan [OPTIONS]  
+Create rawscan of Bosch thermostat.
 ```
 Options:
   --host TEXT                     IP address of gateway or SERIAL for XMPP
