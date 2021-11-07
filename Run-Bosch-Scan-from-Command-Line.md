@@ -183,7 +183,7 @@ Options as Nov 7th, 2021:
 Usage: bosch_cli scan [OPTIONS]
 
   Create rawscan of Bosch thermostat.
-
+```
 Options:
   --host TEXT                     IP address of gateway or SERIAL for XMPP
                                   [required]
@@ -207,3 +207,4 @@ Options:
   -s, --smallscan [HC|DHW|SENSORS|RECORDINGS]
                                   Scan only single circuit of thermostat.
   --help                          Show this message and exit.
+```
