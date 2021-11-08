@@ -1,4 +1,4 @@
-Instructions to setup an environment to scan your network without Home Assistant. Needed to verify the library and track potential issues.
+Instructions to setup an environment to scan your network without Home Assistant. Needed to verify the library and track potential issues (e.g. detect a new firmware on the device).
 
 ## Windows setup using Windows Subsystem Linux 
 
@@ -84,6 +84,12 @@ The HTTP error statments do not indicate a failure of the scan. Some HTTP reques
 ## Troubleshooting
 
 Double check the host serial and the token. They are 9 digit numbers and upper/lower characters for a CT200 Easycontrol. No spaces. Please also double check the passwort. For CT200 it is to be set in the EasyControl app within the section "Settings"-"Personal".
+
+The scan may fail due to an unknown firmware of the device. Use the -i flag in bosch_cli scan in this case
+
+```
+bosch_cli scan -i --host=SERIAL --token=XXXX --password=YYYY --protocol=XMPP --device=IVT
+````
 
 ## Rawscan sample 
 
