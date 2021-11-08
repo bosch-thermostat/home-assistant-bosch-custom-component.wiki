@@ -6,7 +6,9 @@ Follow the insutrctions here: https://docs.microsoft.com/en-us/windows/wsl/insta
 
 Start the Ubuntu termainal by going to Windows key and searching for `Ubuntu 20.04 LTS`.
 
-## Install `Python 3.8/3.9` and `virtualenv` on Ubuntu
+## Setup Virtual Environment (VENV)
+
+### Install `Python 3.8/3.9` and `virtualenv` on Ubuntu
 
 
 Commands below are for python 3.8. If you have python 3.9 replace python3.8 with python3.9.
@@ -24,7 +26,7 @@ deadsnakes are new and old Python versions for Ubuntu.
 
 python3.8-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
 
-## Arch
+### Arch
 
 pacman is a utility which manages software packages in Linux. It uses simple compressed files as a package format, and maintains a text-based package database (more of a hierarchy), just in case some hand tweaking is necessary.
 
@@ -34,7 +36,7 @@ sudo apt install pacman
 pacman -S python
 ```
 
-## Configure VENV
+### Configure VENV
 
 Clone and install the different components
 
