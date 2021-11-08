@@ -26,7 +26,7 @@ deadsnakes are new and old Python versions for Ubuntu.
 
 python3.8-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
 
-### Arch
+### Install Python on Arch Linux
 
 pacman is a utility which manages software packages in Linux. It uses simple compressed files as a package format, and maintains a text-based package database (more of a hierarchy), just in case some hand tweaking is necessary.
 
@@ -46,6 +46,7 @@ mkdir bosch
 cd bosch
 python3.8 -m venv venv
 source venv/bin/activate
+pip3 install wheel
 pip3.8 install bosch-thermostat-client
 ```
 
