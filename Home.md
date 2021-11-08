@@ -10,7 +10,7 @@ Main brands are Bosch, Buderus, Junkers and Nefit.
 All gateway heater able to communicate via IP and local http connectivity should work.
 Pratically, if you are using "Buderus MyDevice" app, "Bosch ProControl" or EasyRemote this component should work.
 
-Others will have to use connection via Xmpp and bosch server. This is not supported in this component.  
+Others will have to use connection via Xmpp and bosch server. 
 
 Known working devices:
 
@@ -21,6 +21,8 @@ Known working devices:
 | IVT | Buderus | RC35 |
 | IVT | Bosch | CS7001i | Denmark |
 | NEFIT | Junkers | CT100 |
+| EASYCONTROL | Bosch | CT200 |
+
 
 
 
