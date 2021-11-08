@@ -49,8 +49,9 @@ source venv/bin/activate
 pip3.8 install bosch-thermostat-client
 ```
 
-## Scan your Bosch devices 
+## Scan for Bosch devices in your network
 
+### Run the scan 
 Use the following command to scan your network for the Bosch gateway and gather information about your setup.
 
 ```bash
@@ -83,7 +84,7 @@ The output of the scan may look like this:
 ```
 The HTTP error statments do not indicate a failure of the scan. Some HTTP requests were not answered for this device. The critical line is "Successfully connected to gateway. Found UUID: 123456789". 
 
-## Troubleshooting
+### Troubleshooting
 
 Double check the host serial and the token. They are 9 digit numbers and upper/lower characters for a CT200 Easycontrol. No spaces. Please also double check the passwort. For CT200 it is to be set in the EasyControl app within the section "Settings"-"Personal".
 
