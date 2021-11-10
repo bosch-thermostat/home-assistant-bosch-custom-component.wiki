@@ -1,5 +1,3 @@
-# Small guide for adding/editing pages
-
 ## Record a feature ticket
 
 Feel free to update the documentation in this wiki. To do so, please open a feature ticket in the issue section and make your activity know. 
