@@ -2,7 +2,25 @@ In case of a errors within the Home Assistant integration a raw scan of the Basc
 
 # Using Home Assistant
 
-... WIP ...
+## Prerequisite
+
+Installation of the integration completed and shows at least one device, if this is not the case, please use the  [Linux Approach](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices/_edit#using-linux).
+
+The result of the raw_scan or debug_scan will be stored in the folder config/www. Check if this folder exists prior running the scan. If it is not on your system, please create it manually, as the scan will fail without this folder. To check the file system, you may use the offical add on "File Editor" available via Supervisor/Add-on Store.
+
+## Run the scan
+
+### Go to Developer Tools
+![Navigate to developer tools](https://user-images.githubusercontent.com/61348455/141646680-4527c349-2696-423c-82fb-2c3c78f43dab.png)
+
+### Start the Bosch thermostat: debug_scan
+Select Bosch thermostat: debug_scan and press "Call Service". The scan will take quite a while. Upon completion a Notification will appear in your sidebar.
+![Bosch thermostat: debug_scan](https://user-images.githubusercontent.com/61348455/141646672-55a8c1d6-86d1-47ce-99dc-0fd666784d31.png)
+
+### Gather the Result
+You may use the add-on File Editor again to view the result of the scan.
+
+![Scan Result](https://user-images.githubusercontent.com/61348455/141647289-a39051c7-4271-4c37-be70-6a3a277f8446.png)
 
 # Using Linux
 
@@ -91,7 +109,7 @@ The scan may fail due to an unknown firmware of the device. Use the -i flag in b
 bosch_cli scan -i --host=SERIAL --token=XXXX --password=YYYY --protocol=XMPP --device=IVT
 ````
 
-## Rawscan sample 
+# Rawscan sample 
 
 For the scan above the HTTP exceptions show as "not found" in the JSON, whis is in line with expectations.
 
@@ -177,6 +195,8 @@ You should find your gateway name in the node "id": "/devices/device1/name".
 ```
 
 In a working Bosch client connection, you should be able to find many details of your home setup.
+
+# Additional details
 
 ## Reference bosch_cli scan usage 
 
