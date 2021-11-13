@@ -6,10 +6,23 @@ You Home Assistant should have a HACS installed and fully working. Please follow
 
 The integration is using HTTP and XMPP to connect to the Bosch gateway. Please ensure that your network has no blocking firewall for XMPP traffic. XMPP uses under normal circumstances port 5222 and or 5223. 
 
-Connection to a CT200 EasyControl requires a password. This needs to be set at the EasyControl App. See details [below](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Integrations-config#password-in-easycontrol-type-app-ct200)
+Connection to a CT200 EasyControl requires a password. This needs to be set at the EasyControl App. See details [below](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Home-Assistant-Installation-Guide#password-in-easycontrol-type-app-ct200)
+
+## Installation steps
 
 
+## Password in EasyControl type app (CT200)
+
+1. Go to Settings:
+[[https://user-images.githubusercontent.com/690510/121515873-f03e9f00-c9ed-11eb-9997-4e228b99abf5.png|width=200px]]
+2. Go to Personal
+[[https://user-images.githubusercontent.com/690510/121515935-ffbde800-c9ed-11eb-916f-746e498575db.png|width=200px]]
+3. Next screen has option to Change your thermostat password.
+
+***
 # Older Content
+
+
 
 To setup component go to Integration page in Home Assistant, click + to add integration and choose
 Bosch thermostat.
@@ -55,10 +68,3 @@ Go to sensors section in Wiki to configure sensors.
 ---------
 
 
-## Password in EasyControl type app (CT200)
-
-1. Go to Settings:
-[[https://user-images.githubusercontent.com/690510/121515873-f03e9f00-c9ed-11eb-9997-4e228b99abf5.png|width=300px]]
-2. Go to Personal
-[[https://user-images.githubusercontent.com/690510/121515935-ffbde800-c9ed-11eb-916f-746e498575db.png|width=300px]]
-3. Next screen has option to Change your thermostat password.
