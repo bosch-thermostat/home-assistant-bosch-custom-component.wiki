@@ -10,14 +10,39 @@ Connection to a CT200 EasyControl requires a password. This needs to be set at t
 
 ## Installation steps
 
+Move to Configuration in your Home Assistant sidebar and select Integration:
+![Go to HA Configuration](https://user-images.githubusercontent.com/61348455/141642646-51582d64-3ea6-4f76-92d0-5dc9d9c195c4.png)
+
+Use the right lower corner button to add an integration. 
+
+![Add Integration](https://user-images.githubusercontent.com/61348455/141642647-c255d236-03ec-49dd-885d-2a517d248eaa.png)
+
+A search dialog appears that shows all integrations available for your installation. If HACS is working successfully, your should be able to search for Bosch by entering it in the search line.
+![Search for Bosch](https://user-images.githubusercontent.com/61348455/141642648-9b8e6b35-2408-45d5-948f-c2ba9e05f888.png)
+
+Select Bosch as integration for installation and click on it. Bosch SHC is the Smart Home Controller and NOT the integration for Buderus, Junkers etc.
+
+![Select Bosch](https://user-images.githubusercontent.com/61348455/141642649-29fab834-28c2-4502-87cf-84f8ca9189bc.png)
+
+After clicking on the integration, you need to select your heating control system. This guide is specific to EasyControl. NEFIT and IVT may differ.
+
+![Select EasyControl](https://user-images.githubusercontent.com/61348455/141642651-1952cc43-2676-4710-b272-cf2218c924ce.png)
+
+You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: sBxycamTLAlfbT6K. The EasyControl is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
+![Enter credentials](https://user-images.githubusercontent.com/61348455/141642652-96e82c97-73a6-43ee-aa7e-9bff4ab8334a.png)
 
 ## Password in EasyControl type app (CT200)
 
 1. Go to Settings:
+
 [[https://user-images.githubusercontent.com/690510/121515873-f03e9f00-c9ed-11eb-9997-4e228b99abf5.png|width=200px]]
 2. Go to Personal
+
 [[https://user-images.githubusercontent.com/690510/121515935-ffbde800-c9ed-11eb-916f-746e498575db.png|width=200px]]
-3. Next screen has option to Change your thermostat password.
+
+3. Next screen has option to Change your thermostat password. There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
+
+
 
 ***
 # Older Content
