@@ -10,33 +10,41 @@ Connection to a CT200 EasyControl requires a credentials. The gateway serial num
 
 ## Installation steps
 
+### Start installation
 Move to Configuration in your Home Assistant sidebar and select Integration:
 ![Go to HA Configuration](https://user-images.githubusercontent.com/61348455/141642646-51582d64-3ea6-4f76-92d0-5dc9d9c195c4.png)
 
+### Add Integration
 Use the right lower corner button to add an integration. 
 
 ![Add Integration](https://user-images.githubusercontent.com/61348455/141642647-c255d236-03ec-49dd-885d-2a517d248eaa.png)
 
+### Search Bosch Interation
 A search dialog appears that shows all integrations available for your installation. If HACS is working successfully, your should be able to search for Bosch by entering it in the search line.
 ![Search for Bosch](https://user-images.githubusercontent.com/61348455/141642648-9b8e6b35-2408-45d5-948f-c2ba9e05f888.png)
 
+### Install integration
 Select Bosch as integration for installation and click on it. Bosch SHC is the Smart Home Controller and NOT the integration for Buderus, Junkers etc.
 
 ![Select Bosch](https://user-images.githubusercontent.com/61348455/141642649-29fab834-28c2-4502-87cf-84f8ca9189bc.png)
 
+### Select Heating Device
 After clicking on the integration, you need to select your heating control system. This guide is specific to EasyControl. NEFIT and IVT may differ.
 
 ![Select EasyControl](https://user-images.githubusercontent.com/61348455/141642651-1952cc43-2676-4710-b272-cf2218c924ce.png)
 
+### Enter Credentials
 You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: 7Eq4jClmTLAlfbT6. The EasyControl password is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
 ![Enter credentials](https://user-images.githubusercontent.com/61348455/141642652-96e82c97-73a6-43ee-aa7e-9bff4ab8334a.png)
 
+### Collect and Set System Configuration
 Be patient now. Your Home Assistant is connecting to the Bosch gateway and fetches the system configuration. This will take more than 10 seconds and should complete within 2 minutes. As a result, the integration will show your setup. Before pressing Finish, you may want to set the Area of the diffent devices. 
 
 In the case below, we have 4 zones or rooms set up. These have Bosch thermostats in each zone. This is equivalent to the rooms setup in the EasyControl app. The other devices are the gateway and the heater itself.
 
 ![Detected Bosch devices](https://user-images.githubusercontent.com/61348455/141642653-4c3860ec-d3ca-4b36-ac06-b37ba0a10849.png)
 
+### Complete Installation
 Pressing Finish will show the integrated Bosch heating system and it's entities. The thermostats will show up in your default Lovelace System Overview after a couple of seconds. Be patient again. NOTE: Many entities/sensors are NOT activated. This needs to be done next. 
 
 ![Installed Bosch integration](https://user-images.githubusercontent.com/61348455/141642655-854d1c4d-df1d-4169-a273-ea4a11cd730f.png)
