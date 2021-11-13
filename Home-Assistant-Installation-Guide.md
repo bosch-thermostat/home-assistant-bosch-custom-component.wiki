@@ -41,6 +41,13 @@ Pressing Finish will show the integrated Bosch heating system and it's entities.
 
 ![Installed Bosch integration](https://user-images.githubusercontent.com/61348455/141642655-854d1c4d-df1d-4169-a273-ea4a11cd730f.png)
 
+## EasyControl Serial Number and Token
+
+You will find serial and token on the back of your EasyControl. This sticker shows them as Login Name and Password. 
+
+Do not enter the - in the password.
+
+[https://user-images.githubusercontent.com/61348455/141644040-13005492-c34a-4caf-9952-aabafc947351.png](EasyControl backside)
 
 ## Password in EasyControl type app (CT200)
 
