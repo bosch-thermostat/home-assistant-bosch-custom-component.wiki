@@ -1,4 +1,10 @@
-Instructions to setup an environment to scan your network without Home Assistant. Needed to verify the library and track potential issues (e.g. detect a new firmware on the device).
+In case of a errors within the Home Assistant integration a raw scan of the Basch devices is needed to analyze the situation. If the HA integration fails at all, this scan needs to be done from a Linux system e.g a Windows subsystem Linux. The later is especially needed, if a new firmware is deployed by Bosch. This guide describes how to perform a raw scan of your Bosch environment.
+
+# Using Home Assistant
+
+... WIP ...
+
+# Using Linux
 
 ## Windows setup using Windows Subsystem Linux 
 
@@ -25,16 +31,6 @@ software-properties-common  provides an abstraction of the used apt repositories
 deadsnakes are new and old Python versions for Ubuntu.
 
 python3.8-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
-
-### Install Python on Arch Linux
-
-pacman is a utility which manages software packages in Linux. It uses simple compressed files as a package format, and maintains a text-based package database (more of a hierarchy), just in case some hand tweaking is necessary.
-
-sudo apt install pacman
-
-```bash
-pacman -S python
-```
 
 ### Configure VENV
 
