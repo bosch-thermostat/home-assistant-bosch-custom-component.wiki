@@ -56,12 +56,12 @@ pip3.8 install bosch-thermostat-client
 Use the following command to scan your network for the Bosch gateway and gather information about your setup.
 
 ```bash
-bosch_cli scan --host=SERIAL --token=XXXX --password=YYYY --protocol=XMPP --device=IVT
+bosch_cli scan --host=101042138 --token=7Eq4jClmTLAlfbT6 --password=MyPass --protocol=XMPP --device=EASYCONTROL
 ```
 
 The output of the scan may look like this:  
 ```
-(venv) user@Base:~/bosch/venv/share/python-wheels$ bosch_cli scan --host=123456789 --token=mytoken --password=mypassword --protocol=XMPP --device=EASYCONTROL -d  
+(venv) user@Base:~/bosch/venv/share/python-wheels$ bosch_cli scan --host=101042138 --token=7Eq4jClmTLAlfbT6 --password=MyPass --protocol=XMPP --device=EASYCONTROL -d  
 2021-11-07 12:45:50 INFO (MainThread) [bosch_thermostat_client.bosch_cli] Debug mode active  
 2021-11-07 12:45:51 INFO (MainThread) [bosch_thermostat_client.bosch_cli] Running scan  
 2021-11-07 12:45:51 INFO (MainThread) [bosch_thermostat_client.bosch_cli] Successfully connected to gateway. Found UUID: 123456789  
@@ -83,11 +83,11 @@ The output of the scan may look like this:
 2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.connectors.xmpp] Msg exception for /gservice_tariff  
 2021-11-07 12:46:29 INFO (MainThread) [bosch_thermostat_client.bosch_cli] Successfully saved result to file: rawscan_101021324.json  
 ```
-The HTTP error statments do not indicate a failure of the scan. Some HTTP requests were not answered for this device. The critical line is "Successfully connected to gateway. Found UUID: 123456789". 
+The HTTP error statments do not indicate a failure of the scan. Some HTTP requests were not answered for this device. The critical line is "Successfully connected to gateway. Found UUID: 101042138 ". 
 
 ### Troubleshooting
 
-Double check the host serial and the token. They are 9 digit numbers and upper/lower characters for a CT200 Easycontrol. No spaces. Please also double check the passwort. For CT200 it is to be set in the EasyControl app within the section "Settings"-"Personal".
+Double check the host serial and the token. They are 9 digit numbers and upper/lower characters for a [CT200 Easycontrol](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Home-Assistant-Installation-Guide#easycontrol-serial-number-and-token). No spaces. Please also double check the passwort. For CT200 it is to be set in the [EasyControl App](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Home-Assistant-Installation-Guide#password-in-easycontrol-type-app-ct200) within the section "Settings"-"Personal".
 
 The scan may fail due to an unknown firmware of the device. Use the -i flag in bosch_cli scan in this case
 
