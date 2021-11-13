@@ -1,3 +1,16 @@
+This page describes the installaton of the Bosch integration.
+
+## Prerequisites
+
+You Home Assistant should have a HACS installed and fully working. Please follow the guide at [HACS](https://hacs.xyz/) for guidance. Manual installation of the integration is possible, but not covered on this page.
+
+The integration is using HTTP and XMPP to connect to the Bosch gateway. Please ensure that your network has no blocking firewall for XMPP traffic. XMPP uses under normal circumstances port 5222 and or 5223. 
+
+Connection to a CT200 EasyControl requires a password. This needs to be set at the EasyControl App. See details [below](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Integrations-config#password-in-easycontrol-type-app-ct200)
+
+
+# Older Content
+
 To setup component go to Integration page in Home Assistant, click + to add integration and choose
 Bosch thermostat.
 [[https://user-images.githubusercontent.com/690510/70213161-00125e80-1739-11ea-8b02-4f411946941d.png|width=300px]]
