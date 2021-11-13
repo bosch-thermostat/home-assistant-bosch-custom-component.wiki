@@ -28,7 +28,7 @@ After clicking on the integration, you need to select your heating control syste
 
 ![Select EasyControl](https://user-images.githubusercontent.com/61348455/141642651-1952cc43-2676-4710-b272-cf2218c924ce.png)
 
-You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: sBxycamTLAlfbT6K. The EasyControl password is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
+You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: 7Eq4jClmTLAlfbT6. The EasyControl password is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
 ![Enter credentials](https://user-images.githubusercontent.com/61348455/141642652-96e82c97-73a6-43ee-aa7e-9bff4ab8334a.png)
 
 Be patient now. Your Home Assistant is connecting to the Bosch gateway and fetches the system configuration. This will take more than 10 seconds and should complete within 2 minutes. As a result, the integration will show your setup. Before pressing Finish, you may want to set the Area of the diffent devices. 
@@ -45,18 +45,20 @@ Pressing Finish will show the integrated Bosch heating system and it's entities.
 
 You will find serial and token on the back of your EasyControl. This sticker shows them as Login Name and Password. 
 
-Do not enter the - in the password.
+Do not enter the - in the password. The printed password 7Eq4-jClm-TLAl-fbT6 should be entered as 7Eq4jClmTLAlfbT6.
 
-[https://user-images.githubusercontent.com/61348455/141644040-13005492-c34a-4caf-9952-aabafc947351.png](EasyControl backside)
+![EasyControl backside](https://user-images.githubusercontent.com/61348455/141644040-13005492-c34a-4caf-9952-aabafc947351.png)
 
 ## Password in EasyControl type app (CT200)
 
 1. Go to Settings:
 
-[[https://user-images.githubusercontent.com/690510/121515873-f03e9f00-c9ed-11eb-9997-4e228b99abf5.png|width=200px]]
+![Easycontrol App](https://user-images.githubusercontent.com/690510/121515873-f03e9f00-c9ed-11eb-9997-4e228b99abf5.png)
+
 2. Go to Personal
 
-[[https://user-images.githubusercontent.com/690510/121515935-ffbde800-c9ed-11eb-916f-746e498575db.png|width=200px]]
+![Easycontrol App](https://user-images.githubusercontent.com/690510/121515935-ffbde800-c9ed-11eb-916f-746e498575db.png)
+
 
 3. Next screen has option to Change your thermostat password. There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
 
