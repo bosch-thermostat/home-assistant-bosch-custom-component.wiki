@@ -67,12 +67,11 @@ pip3.8 install bosch-thermostat-client
 ## Scan for Bosch devices in your network
 
 ### Run the scan 
-Use the following command to scan your network for the Bosch gateway and gather information about your setup.
+Use the "[bosch_cli scan](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices#reference-bosch_cli-scan-usage)" command to scan your network for the Bosch gateway and gather information about your setup.
 
 ```bash
 bosch_cli scan --host=101042138 --token=7Eq4jClmTLAlfbT6 --password=MyPass --protocol=XMPP --device=EASYCONTROL
 ```
-
 The output of the scan may look like this:  
 ```
 (venv) user@Base:~/bosch/venv/share/python-wheels$ bosch_cli scan --host=101042138 --token=7Eq4jClmTLAlfbT6 --password=MyPass --protocol=XMPP --device=EASYCONTROL -d  
