@@ -28,8 +28,19 @@ After clicking on the integration, you need to select your heating control syste
 
 ![Select EasyControl](https://user-images.githubusercontent.com/61348455/141642651-1952cc43-2676-4710-b272-cf2218c924ce.png)
 
-You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: sBxycamTLAlfbT6K. The EasyControl is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
+You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: sBxycamTLAlfbT6K. The EasyControl password is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
 ![Enter credentials](https://user-images.githubusercontent.com/61348455/141642652-96e82c97-73a6-43ee-aa7e-9bff4ab8334a.png)
+
+Be patient now. Your Home Assistant is connecting to the Bosch gateway and fetches the system configuration. This will take more than 10 seconds and should complete within 2 minutes. As a result, the integration will show your setup. Before pressing Finish, you may want to set the Area of the diffent devices. 
+
+In the case below, we have 4 zones or rooms set up. These have Bosch thermostats in each zone. This is equivalent to the rooms setup in the EasyControl app. The other devices are the gateway and the heater itself.
+
+![Detected Bosch devices](https://user-images.githubusercontent.com/61348455/141642653-4c3860ec-d3ca-4b36-ac06-b37ba0a10849.png)
+
+Pressing Finish will show the integrated Bosch heating system and it's entities. The thermostats will show up in your default Lovelace System Overview after a couple of seconds. Be patient again. NOTE: Many entities/sensors are NOT activated. This needs to be done next. 
+
+![Installed Bosch integration](https://user-images.githubusercontent.com/61348455/141642655-854d1c4d-df1d-4169-a273-ea4a11cd730f.png)
+
 
 ## Password in EasyControl type app (CT200)
 
