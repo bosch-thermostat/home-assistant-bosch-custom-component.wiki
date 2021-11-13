@@ -4,7 +4,7 @@ In case of a errors within the Home Assistant integration a raw scan of the Basc
 
 ## Prerequisite
 
-Installation of the integration completed and shows at least one device, if this is not the case, please use the  [Linux Approach](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices/_edit#using-linux).
+Installation of the integration completed and shows at least one device, if this is not the case, please use the  [Linux Approach](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices#using-linux).
 
 The result of the raw_scan or debug_scan will be stored in the folder config/www. Check if this folder exists prior running the scan. If it is not on your system, please create it manually, as the scan will fail without this folder. To check the file system, you may use the offical add on "File Editor" available via Supervisor/Add-on Store.
 
