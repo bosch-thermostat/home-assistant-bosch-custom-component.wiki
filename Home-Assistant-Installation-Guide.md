@@ -20,11 +20,13 @@ Use the right lower corner button to add an integration.
 ![Add Integration](https://user-images.githubusercontent.com/61348455/141642647-c255d236-03ec-49dd-885d-2a517d248eaa.png)
 
 ### Search Bosch Interation
-A search dialog appears that shows all integrations available for your installation. If HACS is working successfully, your should be able to search for Bosch by entering it in the search line.
-![Search for Bosch](https://user-images.githubusercontent.com/61348455/141642648-9b8e6b35-2408-45d5-948f-c2ba9e05f888.png)
+A search dialog appears that shows all integrations available for your installation. If HACS is working successfully, your should be able to search for Bosch by entering it in the search line. ![Search for Bosch](https://user-images.githubusercontent.com/61348455/141642648-9b8e6b35-2408-45d5-948f-c2ba9e05f888.png)
 
 ### Install integration
-Select Bosch as integration for installation and click on it. Bosch SHC is the Smart Home Controller and NOT the integration for Buderus, Junkers etc.
+Select Bosch as integration for installation and click on it. Bosch SHC is the Smart Home Controller and NOT the integration for Buderus, Junkers etc. 
+
+NOTE: In case you only get the Bosch SHC as search result, please restart your HA installation and clear the browser cache.
+
 
 ![Select Bosch](https://user-images.githubusercontent.com/61348455/141642649-29fab834-28c2-4502-87cf-84f8ca9189bc.png)
 
