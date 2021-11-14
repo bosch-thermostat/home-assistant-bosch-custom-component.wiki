@@ -42,13 +42,7 @@ sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt install python3.8 python3.8-venv
 ```
-Some Background:
-
-software-properties-common  provides an abstraction of the used apt repositories. It allows you to easily manage your distribution and independent software vendor software sources.
-
-deadsnakes are new and old Python versions for Ubuntu.
-
-python3.8-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
+Some [background](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices#VENV-Background)
 
 ### Configure VENV
 
@@ -233,3 +227,11 @@ Options:
                                   Scan only single circuit of thermostat.
   --help                          Show this message and exit.
 ```
+
+## VENV Background
+
+software-properties-common  provides an abstraction of the used apt repositories. It allows you to easily manage your distribution and independent software vendor software sources.
+
+deadsnakes are new and old Python versions for Ubuntu.
+
+python3.8-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
