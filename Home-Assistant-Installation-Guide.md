@@ -4,7 +4,7 @@ This page describes the installaton of the Bosch integration.
 
 You Home Assistant should have a HACS installed and fully working. Please follow the guide at [HACS](https://hacs.xyz/) for guidance. Manual installation of the integration is possible, but not covered on this page.
 
-The integration is using HTTP and XMPP to connect to the Bosch gateway. Please ensure that your network has no blocking firewall for XMPP traffic. XMPP uses under normal circumstances port 5222 and or 5223. 
+The integration is using HTTP and XMPP to connect to the Bosch gateway. XMPP uses uport 5222 and 5223. HTTP communication requires port 80. Please ensure that your network has no blocking firewall for XMPP traffic. 
 
 Connection to a CT200 EasyControl requires a credentials. The gateway serial number and token are on the back of the [device](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Home-Assistant-Installation-Guide#easycontrol-serial-number-and-token) or on a separate sticker.  The password needs to be set at the [EasyControl App](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Home-Assistant-Installation-Guide#password-in-easycontrol-type-app-ct200)
 
