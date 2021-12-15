@@ -12,9 +12,9 @@ Connection to a CT200 EasyControl requires a credentials. The gateway serial num
 
 ### Download the repository of the Bosch integration in HACS
 
-In order to add the Bosch integration to HA via HACS, you need to download the repository. Go to HACS and select Integration. Add the repo by using the Plus button in the right lower corner. Search for Bosch and download the rigth repro (not Bosch SHC or Bosch Indego Mower).
+In order to add the Bosch integration to HA via HACS, you need to download the repository. Go to HACS and select Integration. Add the repo by using the Plus button in the right lower corner. Search for Bosch and download the right repro (not Bosch SHC or Bosch Indego Mower).
 
-You need to reboot HA core to make the newly downloaded repro available in HA. Note that in fesh install the HACS add on needs some time to collect all repos. You can check the the status by selecting HACS-About. It should show more than 900 repositories.
+You need to reboot HA core to make the newly downloaded repro available in HA. Note that in a fresh install the HACS add on needs some time to collect all repos. You can check the the status by selecting HACS-About. It should show more than 900 repositories.
 
 ### Add Integration to Home Assistant
 
