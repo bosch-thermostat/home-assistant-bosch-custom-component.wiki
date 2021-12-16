@@ -22,7 +22,7 @@ Download the repository and restart Home Assistant.
 
 You need to reboot HA core to make the newly downloaded repro available in HA. 
 
-Note that in a fresh install the HACS add on needs some time to collect all repos. You can check the the [HACS status](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Home-Assistant-Installation-Guide#HACS-Repository-Status)
+Note that in a fresh install the HACS add on needs some time to collect all repos. You can check the [HACS status](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Home-Assistant-Installation-Guide#HACS-Repository-Status) by using About.
 . 
 
 ### Add Integration to Home Assistant
