@@ -12,14 +12,25 @@ Connection to a CT200 EasyControl requires a credentials. The gateway serial num
 
 ### Download the repository of the Bosch integration in HACS
 
-In order to add the Bosch integration to HA via HACS, you need to download the repository. Go to HACS and select Integration. Add the repo by using the Plus button in the right lower corner. Search for Bosch and download the right repro (not Bosch SHC or Bosch Indego Mower).
+In order to add the Bosch integration to HA via HACS, you need to download the repository. Go to HACS and select Integration. Add the repo by using the Plus button in the right lower corner. Search for Bosch and select the right repro (not Bosch SHC or Bosch Indego Mower).
 
-You need to reboot HA core to make the newly downloaded repro available in HA. Note that in a fresh install the HACS add on needs some time to collect all repos. You can check the the status by selecting HACS-About. It should show more than 900 repositories.
+![Add repo](https://user-images.githubusercontent.com/61348455/146353616-a8be0ce2-ff96-41bd-bee5-2e3bf8957421.png)
+
+Download the repository and restart Home Assistant.
+
+![Download repository](https://user-images.githubusercontent.com/61348455/146354235-3ba34b74-e979-4ffb-b0f0-589789cbe618.png)
+
+You need to reboot HA core to make the newly downloaded repro available in HA. 
+
+Note that in a fresh install the HACS add on needs some time to collect all repos. You can check the the [HACS status](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Home-Assistant-Installation-Guide#HACS-Repository-Status)
+. 
 
 ### Add Integration to Home Assistant
 
 Move to Configuration in your Home Assistant sidebar and select Integration:
-![Go to HA Configuration](https://user-images.githubusercontent.com/61348455/141642646-51582d64-3ea6-4f76-92d0-5dc9d9c195c4.png)
+
+![Go to HA Configuration](https://user-images.githubusercontent.com/61348455/146355118-83245bdf-ba17-4d59-a71f-5a251f4c14a2.png)
+
 Use the right lower corner button to add an integration. 
 
 ![Add Integration](https://user-images.githubusercontent.com/61348455/141642647-c255d236-03ec-49dd-885d-2a517d248eaa.png)
@@ -36,7 +47,7 @@ NOTE: In case you only get the Bosch SHC as search result, please restart your H
 
 
 
-![Select Bosch](https://user-images.githubusercontent.com/61348455/141642649-29fab834-28c2-4502-87cf-84f8ca9189bc.png)
+![Select Bosch](https://user-images.githubusercontent.com/61348455/146355123-d90700b7-f63d-4047-8e46-08246f800b97.png)
 
 ### Select Heating Device
 After clicking on the integration, you need to select your heating control system. This guide is specific to EasyControl. NEFIT and IVT may differ.
@@ -82,5 +93,11 @@ Do not enter the - in the password. The printed password 7Eq4-jClm-TLAl-fbT6 sho
 
 
 3. Next screen has option to Change your thermostat password. There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
+
+### HACS Repository Status
+
+You can check the status of the HACS installation by selecting About in HACS. It should show more that 900 repos. If this is not the case, you need to check the HACS installation.
+
+![HACS About](https://user-images.githubusercontent.com/61348455/146352621-ed5a66cd-6727-469e-b98d-e583861a3e97.png)
 
 
