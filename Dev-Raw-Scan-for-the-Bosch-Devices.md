@@ -1,4 +1,4 @@
-In case of a errors within the Home Assistant integration a raw scan of the Basch devices is needed to analyze the situation. If the HA integration fails at all, this scan needs to be done from a Linux system e.g a Windows subsystem Linux. The later is especially needed, if a new firmware is deployed by Bosch. This guide describes how to perform a raw scan of your Bosch environment.
+In case of a errors within the Home Assistant integration a raw scan of the Bosch devices is needed to analyze the situation. If the HA integration fails at all, this scan needs to be done from a Linux system e.g a Windows subsystem Linux. The later is especially needed, if a new firmware is deployed by Bosch. This guide describes how to perform a raw scan of your Bosch environment.
 
 # Using Home Assistant
 
