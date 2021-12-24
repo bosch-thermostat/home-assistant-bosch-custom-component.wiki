@@ -14,10 +14,11 @@ The result of the raw_scan or debug_scan will be stored in the folder config/www
 ![Navigate to developer tools](https://user-images.githubusercontent.com/61348455/141646680-4527c349-2696-423c-82fb-2c3c78f43dab.png)
 
 ### Start the Bosch thermostat: debug_scan
-Select Bosch thermostat: debug_scan and press "Call Service". The scan will take quite a while. Upon completion a Notification will appear in your sidebar. Expect a runtime of several minutes. For reference: On a Raspberry Pi 3B the execution of the debug_scan took 25 min.
+Select Bosch thermostat: debug_scan and press "Call Service". The scan will take quite a while. Upon completion a Notification will appear in your sidebar. Expect a runtime of several minutes. For reference: On a Raspberry Pi 3B the execution of the debug_scan took 25 min. After completion, you will get a notification from Home Assistant in the lower left corner of the UI.
+
 ![Bosch thermostat: debug_scan](https://user-images.githubusercontent.com/61348455/141646672-55a8c1d6-86d1-47ce-99dc-0fd666784d31.png)
 
-### Gather the Result
+### Gather the Result Manually
 You may use the add-on File Editor again to view the result of the scan.
 
 ![Scan Result](https://user-images.githubusercontent.com/61348455/141647289-a39051c7-4271-4c37-be70-6a3a277f8446.png)
