@@ -51,11 +51,13 @@ NOTE: In case you only get the Bosch SHC as search result, please restart your H
 
 ### Select Heating Device
 After clicking on the integration, you need to select your heating control system. This guide is specific to EasyControl. NEFIT and IVT may differ.
+For the Buderus KM50, KM100 or KM200 select IVT.
 
 ![Select EasyControl](https://user-images.githubusercontent.com/61348455/141642651-1952cc43-2676-4710-b272-cf2218c924ce.png)
 
 ### Enter Credentials
-You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: 7Eq4jClmTLAlfbT6. The EasyControl password is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
+You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: 7Eq4jClmTLAlfbT6. The EasyControl password is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password.
+For the Buderus (IVT) KM50, KM100 or KM200 you must enter the IP-address of the gateway, then the Password from the sticker and final the Password what you selected befor. 
 ![Enter credentials](https://user-images.githubusercontent.com/61348455/141642652-96e82c97-73a6-43ee-aa7e-9bff4ab8334a.png)
 
 ### Collect and Set System Configuration
