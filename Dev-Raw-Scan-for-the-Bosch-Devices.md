@@ -6,7 +6,7 @@ In case of a errors within the Home Assistant integration a raw scan of the Bosc
 
 Installation of the integration completed and shows at least one device, if this is not the case, please use the  [Linux Approach](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices#using-linux).
 
-The result of the raw_scan or debug_scan will be stored in the folder config/www. Check if this folder exists prior running the scan. If it is not on your system, please create it manually, as the scan will fail without this folder. To check the file system, you may use the offical add on "File Editor" available via Supervisor/Add-on Store.
+The result of the raw_scan or debug_scan will be stored in the folder config/www. **Check if this folder exists prior running the scan. If it is not on your system, please create it manually, as the scan will fail without this folder**. To check the file system, you may use the offical add on "File Editor" available via Supervisor/Add-on Store.
 
 ## Run the scan
 
@@ -16,7 +16,7 @@ The result of the raw_scan or debug_scan will be stored in the folder config/www
 ### Start the Bosch thermostat: debug_scan
 Select Bosch thermostat: debug_scan and press "Call Service". The scan will take quite a while. Upon completion a Notification will appear in your sidebar. Expect a runtime of several minutes. For reference: On a Raspberry Pi 3B the execution of the debug_scan took 25 min. After completion, you will get a notification from Home Assistant in the lower left corner of the UI.
 
-![Bosch thermostat: debug_scan](https://user-images.githubusercontent.com/61348455/141646672-55a8c1d6-86d1-47ce-99dc-0fd666784d31.png)
+![Bosch thermostat: debug_scan](https://user-images.githubusercontent.com/690510/176426176-fea2bd34-10a7-4296-ac0f-e4f985cb7b87.png)
 
 ### Gather the Result Manually
 You may use the add-on File Editor again to view the result of the scan.
