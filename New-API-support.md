@@ -34,3 +34,5 @@ It would look like this:
 
 Now go to Energy dashboard and look at gathered data
 ![image](https://user-images.githubusercontent.com/690510/176393575-737f961c-260c-4130-907b-983a93045fab.png)
+
+New API data can be used only by Energy dashboard!
