@@ -25,7 +25,8 @@ Known working devices:
 
 
 
-**Set Up IVT Bosch CS7001i **
+
+## **Set Up IVT Bosch CS7001i**
 
 If you want to connect your Bosch heat pump to your Home Assistant instanz you have to follow these steps. I  had some issues, I hope this will help you. 
 
