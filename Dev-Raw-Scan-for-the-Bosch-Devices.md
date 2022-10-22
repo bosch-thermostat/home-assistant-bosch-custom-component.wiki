@@ -33,15 +33,15 @@ Start the Ubuntu termainal by going to Windows key and searching for `Ubuntu 20.
 
 ## Setup Virtual Environment (VENV)
 
-### Install `Python 3.8/3.9` and `virtualenv` on Ubuntu
+### Install `Python 3.9` and `virtualenv` on Ubuntu
 
 
-Commands below are for python 3.8. If you have python 3.9 replace python3.8 with python3.9.
+Commands below are for python 3.9. If you have python 3.x replace python3.9 with python3.x.
 
 ```bash
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt install python3.8 python3.8-venv
+sudo apt install python3.9 python3.9-venv
 ```
 Some [background](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices#VENV-Background)
 
@@ -53,16 +53,21 @@ Clone and install the different components
 cd ~
 mkdir bosch
 cd bosch
-python3.8 -m venv venv
+python3.9 -m venv venv
 source venv/bin/activate
 pip3 install wheel
-pip3.8 install bosch-thermostat-client
+pip3.9 install bosch-thermostat-client
 ```
+After a sucessful installation the VENV enviroment is running. This is indicated by a prefix _(venv)_ in the Linux command line. It should look like this
+```bash
+(venv) myuser@myhost: ~/bosch$
+```
+Starting and stoping the VENV environment is done by either _source venv/bin/activate_ or simply by the command _deactivate_.
 
 ## Scan for Bosch devices in your network
 
 ### Run the scan 
-Use the "[bosch_cli scan](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices#reference-bosch_cli-scan-usage)" command to scan your network for the Bosch gateway and gather information about your setup.
+Use the "[bosch_cli scan](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices#reference-bosch_cli-scan-usage)" command to scan your network for the Bosch gateway and gather information about your setup. Note: For XMPP protocol connections to the Bosch device (e.g. Easycontrol) the host must be the serial number, not the IP.
 
 ```bash
 bosch_cli scan --host=101042138 --token=7Eq4jClmTLAlfbT6 --password=MyPass --protocol=XMPP --device=EASYCONTROL
@@ -235,4 +240,8 @@ software-properties-common  provides an abstraction of the used apt repositories
 
 deadsnakes are new and old Python versions for Ubuntu.
 
-python3.8-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
+python3.9-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
+
+Starting and stoping the VENV environment is done by either source venv/bin/activate or simply by the command deactivate.
+
+A running VENV environment is indicate by a command line that shows a prefix (venv). 
