@@ -1,4 +1,4 @@
-This page describes the installaton of the Bosch integration.
+This page describes the installation of the Bosch integration.
 
 ## Prerequisites
 
