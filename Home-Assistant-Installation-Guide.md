@@ -45,23 +45,47 @@ Select Bosch as integration for installation and click on it. Bosch SHC is the S
 
 NOTE: In case you only get the Bosch SHC as search result, please restart your HA installation and clear the browser cache.
 
-
-
 ![Select Bosch](https://user-images.githubusercontent.com/61348455/146355123-d90700b7-f63d-4047-8e46-08246f800b97.png)
 
-### Select Heating Device
-After clicking on the integration, you need to select your heating control system. This guide is specific to EasyControl. NEFIT and IVT may differ.
-For the Buderus KM50, KM100 or KM200 select IVT.
+After clicking on the integration, you need to select your heating control system. 
+
+### Configuration of an Easycontrol Device
+
+For EasyControl CT200 select the respective button: 
 
 ![Select EasyControl](https://user-images.githubusercontent.com/61348455/141642651-1952cc43-2676-4710-b272-cf2218c924ce.png)
 
-### Enter Credentials
-You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: 7Eq4jClmTLAlfbT6. The EasyControl password is set by you. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password.
-For the Buderus (IVT) KM50, KM100 or KM200 you must enter the IP-address of the gateway, then the Password from the sticker and final the Password what you selected befor. 
+### Enter Credentials for EasyControl CT200
+
+You will need to enter the gateway serial number, the token and the EasyControl password now. The device has preset serial number and token. These are printed on the back of the EasyControl and on the little manual provided by Bosch. They look like this: Serial 101042138, Access Code: 7Eq4jClmTLAlfbT6. The EasyControl password is set by you in the App on your Smartphone. NOTE: There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password.
+
 ![Enter credentials](https://user-images.githubusercontent.com/61348455/141642652-96e82c97-73a6-43ee-aa7e-9bff4ab8334a.png)
 
+### Configuration of an IVT Device
+
+For devices like Bosch CS7001i, Buderus KM50, KM100 or KM200 please select IVT.
+
+![Select IVT](https://user-images.githubusercontent.com/92332711/186891682-1620a205-84f2-4478-9d9c-5b46e4c76a17.png)
+
+IVT devices use HTTP as network protocol.
+
+![Select protocol](https://user-images.githubusercontent.com/92332711/186891747-4e6d6971-3502-4673-a0ba-3ee11fe25d3f.png)
+
+The IP address of the IVT device needs to be found in your router.
+
+### Enter Credentials for IVT
+
+For the IVT you must enter the IP-address of the gateway, the device access token and the password you defined  in the EasyRemote app. Please find the IP address for your device in your network router.
+
+![IVT Configuration](https://user-images.githubusercontent.com/92332711/186892046-31958418-0086-4f48-9008-8ca3f9d3a1f1.png)
+
+The access token for the device is found on a sticker attached to your IVT. It is listed on the sticker as password. 
+
+![IVT Password](https://user-images.githubusercontent.com/92332711/186892422-7eef0633-86b5-4d2a-a248-e641d1f16f14.png)
+
+
 ### Collect and Set System Configuration
-Be patient now. Your Home Assistant is connecting to the Bosch gateway and fetches the system configuration. This will take more than 10 seconds and should complete within 2 minutes. As a result, the integration will show your setup. Before pressing Finish, you may want to set the Area of the diffent devices. 
+Be patient now. Your Home Assistant is connecting to the Bosch gateway and fetches the system configuration. This will take more than 10 seconds and should complete within 2 minutes. As a result, the integration will show your setup. Before pressing Finish, you may want to set the Area of the different devices. 
 
 In the case below, we have 4 zones or rooms set up. These have Bosch thermostats in each zone. This is equivalent to the rooms setup in the EasyControl app. The other devices are the gateway and the heater itself.
 
