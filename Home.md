@@ -20,6 +20,7 @@ Known working devices:
 | IVT  | Buderus | KM200 |
 | IVT | Buderus | RC35 |
 | IVT | Bosch | CS7001i | Denmark |
+| IVT | IVT| 402| Sweden|
 | NEFIT | Junkers | CT100 |
 | EASYCONTROL | Bosch | CT200 |
 
