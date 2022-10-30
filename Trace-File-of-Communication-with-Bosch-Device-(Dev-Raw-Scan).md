@@ -58,11 +58,14 @@ source venv/bin/activate
 pip3 install wheel
 pip3.9 install bosch-thermostat-client
 ```
-After a sucessful installation the VENV enviroment is running. This is indicated by a prefix _(venv)_ in the Linux command line. It should look like this
+After a sucessful installation the VENV enviroment is running. This is indicated by a prefix _(venv)_ in the Linux command line and should look like this
 ```bash
 (venv) myuser@myhost: ~/bosch$
 ```
-Starting and stoping the VENV environment is done by either _source venv/bin/activate_ or simply by the command _deactivate_.
+### Starting and stoping the VENV environment
+
+A running VENV is indicated be the prefix _(venv)_ in the Linux command line. To stop the VENV use the command _deactivate_.
+Starting VENV is done by via _source venv/bin/activate_.
 
 ## Scan for Bosch devices in your network
 
