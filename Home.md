@@ -30,6 +30,6 @@ Please find some useful documentation within the  wiki
 
 In case of problems with the integration, please provide trace files of the communication between Home Assistant and the Bosch system. This is also useful for feature requests (e.g. addition of a sensor or control)
 
-[How to create a trace file](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Trace-File-of-Communication-the-Bosch-Device-(Dev-Raw-Scan))
+[How to create a trace file](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Trace-File-of-Communication-with-Bosch-Device-(Dev-Raw-Scan))
 
 Have fun with your Bosch devices in Home Assistant. 
