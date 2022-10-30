@@ -1,0 +1,1 @@
+Please use this page: [Trace-File-of-Communication-with-Bosch-Device-(Dev-Raw-Scan)](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Trace-File-of-Communication-with-Bosch-Device-(Dev-Raw-Scan))
