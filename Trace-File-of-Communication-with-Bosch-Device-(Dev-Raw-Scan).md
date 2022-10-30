@@ -14,7 +14,10 @@ The result of the raw_scan or debug_scan will be stored in the folder config/www
 ![Navigate to developer tools](https://user-images.githubusercontent.com/61348455/141646680-4527c349-2696-423c-82fb-2c3c78f43dab.png)
 
 ### Start the Bosch thermostat: debug_scan
-Select Bosch thermostat: debug_scan and press "Call Service". The scan will take quite a while. Upon completion a Notification will appear in your sidebar. Expect a runtime of several minutes. For reference: On a Raspberry Pi 3B the execution of the debug_scan took 25 min. After completion, you will get a notification from Home Assistant in the lower left corner of the UI.
+
+Select **Services** in the devlopment tools and choose _Bosch thermostat: debug_scan_ in the service drop down. Enter _UUID: "123456789"_ in the service data line and press "Call Service". The UUID is the serial number of an EasyControl device. 
+
+The scan will take quite a while. Upon completion a Notification will appear in your sidebar. Expect a runtime of several minutes. For reference: On a Raspberry Pi 3B the execution of the debug_scan took 25 min. After completion, you will get a notification from Home Assistant in the lower left corner of the UI.
 
 ![Bosch thermostat: debug_scan](https://user-images.githubusercontent.com/690510/176426176-fea2bd34-10a7-4296-ac0f-e4f985cb7b87.png)
 
