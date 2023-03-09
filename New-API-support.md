@@ -16,7 +16,7 @@ To enable new API go to Settings -> Devices & Services -> find Bosch and click C
 Enable `Recording` or `Energy` (depends of device you have) sensor you want to gather statistic.
 ![image](https://user-images.githubusercontent.com/690510/176391917-82ccc7a3-174a-4434-be7e-328a607fbbf2.png)
 
-If new API is working state of sensors would change from value to `external`.
+If new API is working state of sensors would change from value to `external` or in newer version to `-7`.
 
 ![image](https://user-images.githubusercontent.com/690510/176392493-2bc6d8ae-75f2-4019-af1c-1add3e7d25d6.png)
 
