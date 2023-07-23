@@ -36,15 +36,15 @@ Start the Ubuntu termainal by going to Windows key and searching for `Ubuntu 20.
 
 ## Setup Virtual Environment (VENV)
 
-### Install `Python 3.9` and `virtualenv` on Ubuntu
+### Install `Python 3.11` and `virtualenv` on Ubuntu
 
 
-Commands below are for python 3.9. If you have python 3.x replace python3.9 with python3.x.
+Commands below are for python 3.11. If you have python 3.x replace python3.9 with python3.x.
 
 ```bash
 sudo apt install software-properties-common
 sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt install python3.9 python3.9-venv
+sudo apt install python3.11 python3.11-venv
 ```
 Some [background](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/wiki/Dev-Raw-Scan-for-the-Bosch-Devices#VENV-Background)
 
@@ -56,10 +56,10 @@ Clone and install the different components
 cd ~
 mkdir bosch
 cd bosch
-python3.9 -m venv venv
+python3.11 -m venv venv
 source venv/bin/activate
 pip3 install wheel
-pip3.9 install bosch-thermostat-client
+pip3.11 install bosch-thermostat-client
 ```
 After a sucessful installation the VENV enviroment is running. This is indicated by a prefix _(venv)_ in the Linux command line and should look like this
 ```bash
@@ -246,7 +246,7 @@ software-properties-common  provides an abstraction of the used apt repositories
 
 deadsnakes are new and old Python versions for Ubuntu.
 
-python3.9-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
+python3.11-venv is a tool used to create an isolated Python environment. This environment has its own installation directories that doesn't share libraries with other virtualenv environments (and optionally doesn't access the globally installed libraries either).
 
 Starting and stoping the VENV environment is done by either source venv/bin/activate or simply by the command deactivate.
 
