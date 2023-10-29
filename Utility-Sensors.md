@@ -6,12 +6,12 @@ This approach lets you create a cumulative total spending sensor to be used on t
 * MariaDB needs to be set up and working.
 * You need to enable the New API of the Bosch component.
 
-You need to create two sql sensors each corresponding to the sensors:echenergy_central_heatingexternal and sensors:ehwenergy_hot_waterexternal.
+You need to create two sql sensors each corresponding to the energy:echenergy_central_heatingexternal and energy:ehwenergy_hot_waterexternal.
 
 ## **Sensor 1:**
 **Database URL:** your database URL starting with mysql://
 
-**SELECT Query:** `SELECT sum FROM statistics WHERE metadata_id = ( SELECT id FROM statistics_meta WHERE statistic_id = "sensors:ehwenergy_hot_waterexternal" ) ORDER BY id DESC LIMIT 0, 1`
+**SELECT Query:** `SELECT sum FROM statistics WHERE metadata_id = ( SELECT id FROM statistics_meta WHERE statistic_id = "energy:ehwenergy_hot_waterexternal" ) ORDER BY id DESC LIMIT 0, 1`
 
 **Column:** sum
 
@@ -22,7 +22,7 @@ You need to create two sql sensors each corresponding to the sensors:echenergy_c
 ## **Sensor 2:**
 **Database URL:** your database URL starting with mysql://
 
-**SELECT Query:** `SELECT sum FROM statistics WHERE metadata_id = ( SELECT id FROM statistics_meta WHERE statistic_id = "sensors:echenergy_central_heatingexternal" ) ORDER BY id DESC LIMIT 0, 1`
+**SELECT Query:** `SELECT sum FROM statistics WHERE metadata_id = ( SELECT id FROM statistics_meta WHERE statistic_id = "energy:echenergy_central_heatingexternal" ) ORDER BY id DESC LIMIT 0, 1`
 
 **Column:** sum
 
