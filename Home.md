@@ -21,6 +21,7 @@ Known working devices:
 | IVT | Buderus | RC35 |
 | IVT | Bosch | CS7001i | Denmark |
 | IVT | IVT| 402| Sweden|
+| IVT | Bosch| Compress 4000 2.0 EW| Sweden|
 | NEFIT | Junkers | CT100 |
 | EASYCONTROL | Bosch | CT200 |
 
