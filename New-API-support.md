@@ -25,8 +25,6 @@ Enable `Recording` or `Energy` (depends of device you have) sensor you want to g
 Now go to Settings -> Dashboards -> Energy and set up Gas consumption.
 External statistics has `:` instead of `.` as entities and names begins with `Stats ...`.
 
-![image](https://user-images.githubusercontent.com/690510/176392992-5b9f7549-c824-419e-98da-4dc81b919ff1.png)
-
 Choose stats you'd want to display.
 **Important note! It's impossible yet to keep track of costs with external statistics!**
 
