@@ -24,6 +24,7 @@ Known working devices:
 | IVT | Bosch| Compress 4000 2.0 EW| Sweden|
 | NEFIT | Junkers | CT100 |
 | EASYCONTROL | Bosch | CT200 |
+| EASYCONTROL | Bosch | CT200 | France |
 
 Please find some useful documentation within the  wiki
 
