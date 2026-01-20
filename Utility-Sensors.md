@@ -13,6 +13,10 @@ You need to create two sql sensors each corresponding to the energy:echenergy_ce
 
 **SELECT Query:** `SELECT sum FROM statistics WHERE metadata_id = ( SELECT id FROM statistics_meta WHERE statistic_id = "energy:ehwenergy_hot_waterexternal" ) ORDER BY id DESC LIMIT 0, 1`
 
+or tried with Bosch CT200 / Easycontrol
+
+**SELECT Query:** `SELECT sum FROM statistics WHERE metadata_id = ( SELECT id FROM statistics_meta WHERE statistic_id = "energy:ghwenergy_hot_waterexternal" ) ORDER BY id DESC LIMIT 0, 1`
+
 **Column:** sum
 
 **Unit of Measure:** kWh
@@ -23,6 +27,10 @@ You need to create two sql sensors each corresponding to the energy:echenergy_ce
 **Database URL:** your database URL starting with mysql://
 
 **SELECT Query:** `SELECT sum FROM statistics WHERE metadata_id = ( SELECT id FROM statistics_meta WHERE statistic_id = "energy:echenergy_central_heatingexternal" ) ORDER BY id DESC LIMIT 0, 1`
+
+or tried with Bosch CT200 / Easycontrol
+
+**SELECT Query:** `SELECT sum FROM statistics WHERE metadata_id = ( SELECT id FROM statistics_meta WHERE statistic_id = "energy:gchenergy_central_heatingexternal" ) ORDER BY id DESC LIMIT 0, 1`
 
 **Column:** sum
 
