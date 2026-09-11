@@ -75,7 +75,9 @@ The IP address of the IVT device needs to be found in your router.
 
 ### Enter Credentials for IVT
 
-For the IVT you must enter the IP-address of the gateway, the device access token and the password you defined  in the EasyRemote app. Please find the IP address for your device in your network router.
+For the IVT you must enter the IP-address of the gateway, the device access token and the device password. Please find the IP address for your device in your network router.
+
+> **The device password is not an account password.** It is not your SingleKey ID, and it is not your MyBuderus / Bosch Home Comfort account password. On Buderus gateways it is also frequently *not* set by the app that prompts you for it — see [Setting the device password on Buderus gateways](#setting-the-device-password-on-buderus-gateways-km100-km200) if setup fails with a decryption error.
 
 ![IVT Configuration](https://user-images.githubusercontent.com/92332711/186892046-31958418-0086-4f48-9008-8ca3f9d3a1f1.png)
 
@@ -119,6 +121,55 @@ Do not enter the - in the password. The printed password 7Eq4-jClm-TLAl-fbT6 sho
 
 
 3. Next screen has option to Change your thermostat password. There were reports of issues with passwords longer than 8 letters and with passwords that contained special characters. If the integration does not work, please check the password. 
+
+### Setting the device password on Buderus gateways (KM100, KM200)
+
+If setup fails with a decryption error such as:
+
+```
+Wrong IP or credentials at <IP> - Unable to decrypt: 'utf-8' codec can't decode byte 0x82 in position 1: invalid start byte
+```
+
+then the most likely cause is that **the device password was never actually set on the gateway**, even though an app asked you to set one.
+
+**Why this happens.** The **MyBuderus** app pairs with the gateway using its QR code, which
+carries the ID and access token. It does not need the device password at all — but it still
+prompts you for one, and does not write it to the gateway. Resetting the password at the
+boiler control panel can look the same way: the reset option disappears afterwards, which
+reads as success. In both cases the gateway ends up with no usable password, while you
+believe one is set.
+
+The separate **Buderus MyDevice** app connects to the gateway locally, so it genuinely needs
+the password — and setting it there does write it to the gateway.
+
+**How to fix it**
+
+1. Install the **Buderus MyDevice** app. This is a different app from MyBuderus.
+2. Add the gateway by scanning its QR code.
+3. Set the device password when prompted. The app will say it is rewriting or resetting it.
+4. Choose the local-only connection option if offered.
+5. Verify from any computer on the same network before retrying in Home Assistant:
+
+```
+pip install bosch-thermostat-client
+bosch_cli query --host <gateway IP> --token <access token without dashes> --password <password> --protocol HTTP --device ivt -p /gateway/uuid
+```
+
+If this returns the gateway UUID, the password is set correctly and Home Assistant will
+accept it too.
+
+**Notes**
+
+- Keep the password simple. There are reports of failures with passwords longer than 8
+  characters and with passwords containing special characters.
+- The access token is the value printed on the gateway sticker as *password*, entered
+  without the dashes.
+- Re-pairing successfully in the MyBuderus app does **not** confirm the password is correct,
+  since that app never uses it. Only a local check, such as the command above or the
+  MyDevice app, confirms it.
+
+Thanks to @starenchanter, @malkie-hass and @luhema for tracking this down in
+[#548](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component/issues/548).
 
 ### HACS Repository Status
 
